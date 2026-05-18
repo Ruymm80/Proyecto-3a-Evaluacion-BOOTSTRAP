@@ -1,0 +1,319 @@
+/* ===== PALETA (de claro a oscuro) ===== */
+:root {
+  --rojo1: #E59596;  /* más claro */
+  --rojo2: #C77477;  /* medio */
+  --rojo3: #A64253;  /* más oscuro */
+
+  --negro: #000000;
+  --blanco: #ffffff;
+  --gris: #aaaaaaaa;
+
+  --fondo: #1a1a1a;
+}
+
+/* ===== BACKGROUNDS ===== */
+.bg-rojo1 { background-color: var(--rojo1) !important; }
+.bg-rojo2 { background-color: var(--rojo2) !important; }
+.bg-rojo3 { background-color: var(--rojo3) !important; }
+.bg-fondo { background-color: var(--fondo) !important; }
+
+/* ===== TEXTOS ===== */
+.text-blanco { color: var(--blanco) !important; }
+.text-gris { color: var(--gris) !important; }
+.text-negro { color: var(--negro) !important; }
+.text-rojo1 { color: var(--rojo1) !important; }
+.text-rojo2 { color: var(--rojo2) !important; }
+.text-rojo3 { color: var(--rojo3) !important; }
+
+/* ===== BASE ===== */
+body {
+  background-color: var(--fondo) !important;
+  color: var(--blanco) !important;
+}
+
+body.bg-fondo {
+  background-color: var(--fondo) !important;
+  color: var(--blanco) !important;
+}
+
+.text-base {
+  color: var(--blanco) !important;
+}
+
+.caesar-dressing-regular {
+  font-family: "Caesar Dressing", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.h1 {
+  font-size: 4rem;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 2px solid #5a0000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(255, 102, 0, 0.5);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  padding: 1rem 2rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar-brand b {
+  color: var(--blanco);
+}
+
+.navbar-title {
+  flex-grow: 1;
+  text-align: center;
+  color: var(--blanco) !important;
+  font-family: "Caesar Dressing", system-ui;
+  font-size: 1.5rem;
+  margin: 0;
+  display: block;
+}
+
+.navbar-nav .nav-link {
+  color: var(--blanco) !important;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--rojo1) !important;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: bold;
+  color: var(--rojo1) !important;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+  background-color: #2a2a2a;
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--blanco);
+  margin-bottom: 40px;
+}
+
+.hero-section h2 {
+  font-family: "Caesar Dressing", system-ui;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: var(--blanco);
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--blanco);
+}
+
+/* ===== SECCIÓN DE INFORMACIÓN ===== */
+.info-section {
+  padding: 40px 20px !important;
+  background-color: #2a2a2a !important;
+  margin-bottom: 40px !important;
+  border-radius: 10px !important;
+}
+
+.info-section h3 {
+  font-family: "Caesar Dressing", system-ui;
+  color: var(--rojo1) !important;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.info-section h4 {
+  color: var(--blanco) !important;
+}
+
+/* ===== ACORDEONES ===== */
+.accordion-button {
+  background-color: var(--rojo1) !important;
+  color: var(--blanco) !important;
+  font-weight: bold;
+  border: none !important;
+  font-size: 1.1rem;
+  padding: 15px 20px;
+  transition: all 0.3s ease;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: var(--rojo3) !important;
+  color: var(--blanco) !important;
+  box-shadow: none !important;
+}
+
+.accordion-button:hover {
+  background-color: var(--rojo2) !important;
+  color: var(--blanco) !important;
+}
+
+.accordion-button:focus {
+  border-color: var(--rojo1) !important;
+  box-shadow: 0 0 0 0.25rem rgba(229, 149, 150, 0.25) !important;
+  outline: none !important;
+}
+
+.accordion-button::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e") !important;
+}
+
+.accordion-body {
+  background-color: #1a1a1a !important;
+  color: var(--blanco) !important;
+  border-top: 2px solid var(--rojo1) !important;
+  padding: 20px !important;
+}
+
+.accordion-body p {
+  color: var(--blanco) !important;
+  margin-bottom: 10px;
+}
+
+.accordion-body ul {
+  color: var(--blanco) !important;
+}
+
+.accordion-body li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: var(--blanco) !important;
+}
+
+/* ===== FAQ SECTION ===== */
+.faq-section {
+  padding: 40px 20px !important;
+  background-color: #2a2a2a !important;
+  margin-bottom: 40px !important;
+  border-radius: 10px !important;
+}
+
+.faq-section h3 {
+  font-family: "Caesar Dressing", system-us;
+  color: var(--rojo1) !important;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.faq-item {
+  margin-bottom: 15px;
+}
+
+.faq-item .accordion-button {
+  background-color: #3a3a3a !important;
+  color: var(--blanco) !important;
+  border-left: 4px solid var(--rojo1) !important;
+  padding-left: 20px;
+  font-size: 1rem;
+}
+
+.faq-item .accordion-button:hover {
+  background-color: #404040 !important;
+  color: var(--blanco) !important;
+}
+
+.faq-item .accordion-button:not(.collapsed) {
+  background-color: var(--rojo1) !important;
+  color: var(--blanco) !important;
+}
+
+.faq-item .accordion-body {
+  background-color: #1a1a1a !important;
+  border-left: 4px solid var(--rojo1) !important;
+  color: var(--blanco) !important;
+}
+
+/* ===== TARJETAS DE CONTENIDO ===== */
+.content-card {
+  background-color: #252525 !important;
+  padding: 25px !important;
+  border-radius: 8px !important;
+  border-left: 4px solid var(--rojo1) !important;
+  margin-bottom: 20px !important;
+  transition: all 0.3s ease;
+}
+
+.content-card:hover {
+  background-color: #2f2f2f !important;
+  box-shadow: 0 4px 12px rgba(229, 149, 150, 0.2) !important;
+}
+
+.content-card h4 {
+  color: var(--rojo1) !important;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.content-card p {
+  color: var(--blanco) !important;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* ===== IMÁGENES DISTRIBUIDAS ===== */
+.image-container {
+  margin: 30px 0;
+  text-align: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(229, 149, 150, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(229, 149, 150, 0.5);
+}
+
+.image-caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: var(--rojo1);
+  font-style: italic;
+}
+
+/* ===== FOOTER ===== */
+.footer-section {
+  background-color: var(--rojo3);
+  color: var(--blanco);
+  padding: 30px 20px;
+}
+
+.footer-section strong {
+  color: var(--blanco);
+}
+
+.footer-section a {
+  color: var(--blanco);
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-section a:hover {
+  color: var(--rojo1);
+  transform: scale(1.2);
+}
